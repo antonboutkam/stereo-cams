@@ -1,0 +1,1 @@
+python3.10 stereo_depth_mouse_click.py

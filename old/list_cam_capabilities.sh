@@ -1,0 +1,2 @@
+v4l2-ctl -d /dev/video0 --list-formats-ext
+v4l2-ctl -d /dev/video3 --list-formats-ext
